@@ -4,7 +4,7 @@ SZC SINGLE-PAGE WEBSITE
 This is a static, deploy-ready website. The main website is now a single page:
 - index.html — all sections and service information
 - style.css — responsive visual system and layout
-- script.js — mobile navigation and active-section state
+- script.js — mobile navigation, active-section state and project category filters
 
 The former individual service pages have been removed from this package. The sitemap now lists only the homepage. The existing logo, icon, manifest, social preview image, robots.txt, 404 page and GitHub Pages workflow are retained.
 
@@ -19,7 +19,7 @@ The main WhatsApp CTA points to +91 94005 40669. Update that number in index.htm
 Contact is routed through the existing WhatsApp and Instagram links.
 
 NOTES
-- The portfolio currently includes the Farm Fresh Honey project that was already present in the source website.
+- The homepage includes a Selected Work portfolio section with visual previews for Minqids, Turfway, SZC Agency OS, HEY TAXI, SZC Pay and the SZC studio identity. Project previews are illustrative CSS compositions, not screenshots of deployed products. Update project descriptions, statuses and links as each project is published.
 - No client counts, testimonials, awards, performance figures or guarantees have been invented.
 - Mobile app and AI automation capabilities are presented as services; ensure the delivery scope and technology are agreed for each project.
 
